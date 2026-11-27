@@ -10,22 +10,13 @@ export function Logo({ tone = "dark", className }) {
       aria-label={`${t.company.name} — ${t.nav.home}`}
       className={cn("group flex items-center gap-3", className)}
     >
-      <span
-        className={cn(
-          "relative flex h-11 w-11 shrink-0 items-center justify-center border",
-          tone === "light" ? "border-gold/50" : "border-navy/20",
-        )}
-      >
-        <span className="absolute inset-1 border border-gold/30" aria-hidden="true" />
-        <span
-          className={cn(
-            "font-heading text-[13px] font-bold",
-            tone === "light" ? "text-gold-light" : "text-navy",
-          )}
-        >
-          SS
-        </span>
-      </span>
+      <img
+        src="/logo-emblem.png"
+        alt=""
+        width={44}
+        height={44}
+        className={cn("h-11 w-11 shrink-0 object-contain", tone === "light" && "rounded-full bg-white p-0.5")}
+      />
       <span className="flex flex-col leading-none">
         <span
           className={cn(

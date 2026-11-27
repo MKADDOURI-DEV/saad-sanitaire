@@ -20,9 +20,11 @@ export const Route = createRootRoute({
         content:
           "Entreprise marocaine d'installations techniques du bâtiment depuis 2006 : plomberie sanitaire, climatisation, piscine, désenfumage, ventilation et chauffage.",
       },
-      { name: "theme-color", content: "#0A1E3C" },
+      { name: "theme-color", content: "#004AAD" },
     ],
     links: [
+      { rel: "icon", type: "image/png", href: "/favicon.png" },
+      { rel: "apple-touch-icon", href: "/favicon.png" },
       { rel: "stylesheet", href: appCss },
       { rel: "preconnect", href: "https://fonts.googleapis.com" },
       { rel: "preconnect", href: "https://fonts.gstatic.com", crossOrigin: "anonymous" },

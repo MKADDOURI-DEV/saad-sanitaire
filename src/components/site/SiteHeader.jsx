@@ -56,7 +56,7 @@ export function SiteHeader() {
       <div
         className={cn(
           "border-b border-border bg-background/95 backdrop-blur transition-shadow duration-300",
-          scrolled && "shadow-[0_10px_30px_-24px_rgba(10,30,60,0.6)]",
+          scrolled && "shadow-[0_10px_30px_-24px_rgba(0,48,111,0.6)]",
         )}
       >
         <div className="shell flex h-[72px] items-center justify-between gap-6">

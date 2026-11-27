@@ -14,15 +14,15 @@ export default {
   		},
   		colors: {
   			navy: {
-  				DEFAULT: '#0A1E3C',
-  				900: '#071528',
-  				700: '#122A4D',
-  				600: '#1B3A66'
+  				DEFAULT: '#00306F',
+  				900: '#00214D',
+  				700: '#003B8A',
+  				600: '#004AAD'
   			},
   			gold: {
-  				DEFAULT: '#C5A059',
-  				deep: '#A68444',
-  				light: '#E3CD9E'
+  				DEFAULT: '#38B6FF',
+  				deep: '#3A84EF',
+  				light: '#A8DCFF'
   			},
   			steel: '#4A5568',
   			surface: '#F8F9FA',
