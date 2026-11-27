@@ -1,0 +1,240 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 210 17% 98%;
+    --foreground: 216 71% 14%;
+    --card: 0 0% 100%;
+    --card-foreground: 216 71% 14%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 216 71% 14%;
+    --primary: 216 71% 14%;
+    --primary-foreground: 0 0% 100%;
+    --secondary: 39 48% 56%;
+    --secondary-foreground: 216 71% 14%;
+    --muted: 210 16% 94%;
+    --muted-foreground: 218 9% 35%;
+    --accent: 39 48% 56%;
+    --accent-foreground: 216 71% 14%;
+    --destructive: 0 70% 45%;
+    --destructive-foreground: 0 0% 100%;
+    --border: 216 18% 88%;
+    --input: 216 18% 86%;
+    --ring: 39 48% 56%;
+    --chart-1: 216 71% 14%;
+    --chart-2: 39 48% 56%;
+    --chart-3: 218 9% 35%;
+    --chart-4: 39 30% 74%;
+    --chart-5: 216 30% 40%;
+    --radius: 0.25rem;
+    --font-heading: "Montserrat", ui-sans-serif, system-ui, sans-serif;
+    --font-body: "Inter", ui-sans-serif, system-ui, sans-serif;
+    --font-display: "Montserrat", ui-sans-serif, system-ui, sans-serif;
+    --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace;
+    --sidebar-background: 0 0% 98%;
+    --sidebar-foreground: 240 5.3% 26.1%;
+    --sidebar-primary: 240 5.9% 10%;
+    --sidebar-primary-foreground: 0 0% 98%;
+    --sidebar-accent: 240 4.8% 95.9%;
+    --sidebar-accent-foreground: 240 5.9% 10%;
+    --sidebar-border: 220 13% 91%;
+    --sidebar-ring: 39 48% 56%;
+  }
+
+  .dark {
+    --background: 216 71% 8%;
+    --foreground: 0 0% 98%;
+    --card: 216 60% 11%;
+    --card-foreground: 0 0% 98%;
+    --popover: 216 60% 11%;
+    --popover-foreground: 0 0% 98%;
+    --primary: 0 0% 98%;
+    --primary-foreground: 216 71% 14%;
+    --secondary: 39 48% 56%;
+    --secondary-foreground: 216 71% 14%;
+    --muted: 216 40% 16%;
+    --muted-foreground: 0 0% 70%;
+    --accent: 39 48% 56%;
+    --accent-foreground: 216 71% 14%;
+    --destructive: 0 62.8% 40%;
+    --destructive-foreground: 0 0% 98%;
+    --border: 216 30% 20%;
+    --input: 216 30% 20%;
+    --ring: 39 48% 56%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+
+  html {
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply bg-background text-foreground font-body antialiased;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4,
+  h5 {
+    @apply font-heading;
+    text-wrap: balance;
+  }
+
+  p {
+    text-wrap: pretty;
+  }
+
+  [dir="rtl"] body {
+    font-family: "IBM Plex Sans Arabic", "Inter", ui-sans-serif, system-ui, sans-serif;
+  }
+
+  ::selection {
+    background-color: #c5a059;
+    color: #0a1e3c;
+  }
+}
+
+@layer components {
+  .shell {
+    @apply mx-auto w-full max-w-[1320px] px-5 sm:px-8 lg:px-12;
+  }
+
+  .eyebrow {
+    @apply text-[10px] font-semibold uppercase sm:text-[11px];
+    color: #a68444;
+    letter-spacing: 0.3em;
+  }
+
+  .hairline {
+    @apply h-px w-full bg-border;
+  }
+
+  .nav-link {
+    @apply text-[11px] font-semibold uppercase transition-colors duration-200;
+    color: rgba(10, 30, 60, 0.65);
+    letter-spacing: 0.16em;
+  }
+
+  .nav-link:hover {
+    color: #0a1e3c;
+  }
+
+  .nav-link-active {
+    color: #0a1e3c;
+  }
+
+  .field-label {
+    @apply mb-2 block text-[11px] font-semibold uppercase;
+    color: rgba(10, 30, 60, 0.7);
+    letter-spacing: 0.16em;
+  }
+
+  .blueprint-grid {
+    background-image:
+      linear-gradient(to right, rgba(197, 160, 89, 0.16) 1px, transparent 1px),
+      linear-gradient(to bottom, rgba(197, 160, 89, 0.16) 1px, transparent 1px);
+    background-size: 72px 72px;
+  }
+}
+
+/* Corporate palette, declared here so the brand colours never depend on the theme build. */
+@layer utilities {
+  .text-navy { color: rgb(10 30 60); }
+  .text-navy\/20 { color: rgb(10 30 60 / 0.2); }
+  .text-navy\/40 { color: rgb(10 30 60 / 0.4); }
+  .text-navy\/45 { color: rgb(10 30 60 / 0.45); }
+  .text-navy\/55 { color: rgb(10 30 60 / 0.55); }
+  .text-navy\/60 { color: rgb(10 30 60 / 0.6); }
+  .text-navy\/65 { color: rgb(10 30 60 / 0.65); }
+  .text-navy\/70 { color: rgb(10 30 60 / 0.7); }
+  .text-navy\/75 { color: rgb(10 30 60 / 0.75); }
+  .text-navy\/80 { color: rgb(10 30 60 / 0.8); }
+  .text-gold { color: rgb(197 160 89); }
+  .text-gold\/70 { color: rgb(197 160 89 / 0.7); }
+  .text-gold-deep { color: rgb(166 132 68); }
+  .text-gold-light { color: rgb(227 205 158); }
+  .text-steel { color: rgb(74 85 104); }
+  .text-steel\/40 { color: rgb(74 85 104 / 0.4); }
+  .text-steel\/45 { color: rgb(74 85 104 / 0.45); }
+  .text-steel\/50 { color: rgb(74 85 104 / 0.5); }
+  .text-steel\/60 { color: rgb(74 85 104 / 0.6); }
+  .text-steel\/65 { color: rgb(74 85 104 / 0.65); }
+  .text-steel\/70 { color: rgb(74 85 104 / 0.7); }
+  .text-steel\/80 { color: rgb(74 85 104 / 0.8); }
+
+  .bg-navy { background-color: rgb(10 30 60); }
+  .bg-navy\/5 { background-color: rgb(10 30 60 / 0.05); }
+  .bg-navy\/60 { background-color: rgb(10 30 60 / 0.6); }
+  .bg-navy\/85 { background-color: rgb(10 30 60 / 0.85); }
+  .bg-gold { background-color: rgb(197 160 89); }
+  .bg-gold\/10 { background-color: rgb(197 160 89 / 0.1); }
+  .bg-gold\/50 { background-color: rgb(197 160 89 / 0.5); }
+  .bg-gold-light { background-color: rgb(227 205 158); }
+  .bg-surface { background-color: rgb(248 249 250); }
+
+  .border-navy { border-color: rgb(10 30 60); }
+  .border-navy\/15 { border-color: rgb(10 30 60 / 0.15); }
+  .border-navy\/20 { border-color: rgb(10 30 60 / 0.2); }
+  .border-navy\/25 { border-color: rgb(10 30 60 / 0.25); }
+  .border-navy\/30 { border-color: rgb(10 30 60 / 0.3); }
+  .border-navy\/35 { border-color: rgb(10 30 60 / 0.35); }
+  .border-navy\/40 { border-color: rgb(10 30 60 / 0.4); }
+  .border-gold { border-color: rgb(197 160 89); }
+  .border-gold\/30 { border-color: rgb(197 160 89 / 0.3); }
+  .border-gold\/40 { border-color: rgb(197 160 89 / 0.4); }
+  .border-gold\/50 { border-color: rgb(197 160 89 / 0.5); }
+  .border-gold\/60 { border-color: rgb(197 160 89 / 0.6); }
+
+  .ring-gold\/40 { --tw-ring-color: rgb(197 160 89 / 0.4); }
+
+  .from-navy {
+    --tw-gradient-from: rgb(10 30 60);
+    --tw-gradient-stops: var(--tw-gradient-from), var(--tw-gradient-to, rgb(10 30 60 / 0));
+  }
+  .from-navy\/75 {
+    --tw-gradient-from: rgb(10 30 60 / 0.75);
+    --tw-gradient-stops: var(--tw-gradient-from), var(--tw-gradient-to, rgb(10 30 60 / 0));
+  }
+  .from-navy\/80 {
+    --tw-gradient-from: rgb(10 30 60 / 0.8);
+    --tw-gradient-stops: var(--tw-gradient-from), var(--tw-gradient-to, rgb(10 30 60 / 0));
+  }
+  .via-navy\/10 {
+    --tw-gradient-to: rgb(10 30 60 / 0);
+    --tw-gradient-stops: var(--tw-gradient-from), rgb(10 30 60 / 0.1), var(--tw-gradient-to, rgb(10 30 60 / 0));
+  }
+  .via-navy\/30 {
+    --tw-gradient-to: rgb(10 30 60 / 0);
+    --tw-gradient-stops: var(--tw-gradient-from), rgb(10 30 60 / 0.3), var(--tw-gradient-to, rgb(10 30 60 / 0));
+  }
+
+  .hover\:bg-navy:hover { background-color: rgb(10 30 60); }
+  .hover\:bg-gold:hover { background-color: rgb(197 160 89); }
+  .hover\:bg-gold-light:hover { background-color: rgb(227 205 158); }
+  .hover\:bg-surface:hover { background-color: rgb(248 249 250); }
+  .hover\:border-gold:hover { border-color: rgb(197 160 89); }
+  .hover\:border-gold\/60:hover { border-color: rgb(197 160 89 / 0.6); }
+  .hover\:border-navy:hover { border-color: rgb(10 30 60); }
+  .hover\:border-navy\/35:hover { border-color: rgb(10 30 60 / 0.35); }
+  .hover\:text-navy:hover { color: rgb(10 30 60); }
+  .hover\:text-gold-deep:hover { color: rgb(166 132 68); }
+  .hover\:text-gold-light:hover { color: rgb(227 205 158); }
+
+  .focus\:border-gold:focus { border-color: rgb(197 160 89); }
+  .focus\:ring-gold\/40:focus { --tw-ring-color: rgb(197 160 89 / 0.4); }
+
+  .group:hover .group-hover\:border-gold { border-color: rgb(197 160 89); }
+  .group:hover .group-hover\:text-gold { color: rgb(197 160 89); }
+  .group:hover .group-hover\:text-gold-deep { color: rgb(166 132 68); }
+  .group:hover .group-hover\:text-navy { color: rgb(10 30 60); }
+}
